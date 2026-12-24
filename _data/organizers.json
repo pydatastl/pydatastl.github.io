@@ -46,5 +46,14 @@
       "Abhijeet Malviya is an AI/ML engineer, cybersecurity researcher, and open-source contributor with over four years of experience developing intelligent systems, scalable software, and secure AI applications. He is currently pursuing a Master’s degree in Computer Science at the University of Nevada, Las Vegas (UNLV), where his research focuses on machine unlearning, retrieval-augmented generation (RAG) security, and adversarial attacks on AI systems. His work spans large language models, AI security, and applied machine learning, and he is passionate about advancing trustworthy AI, building practical security solutions, and contributing to the open-source community."
     ],
     "photo": "/assets/images/organizers/abhijeet.jpeg"
+  },
+  {
+    "name": "Sarika Gauba",
+    "position": "Website Chair",
+    "description": [
+      "Sarika Gauba is a St. Louis-based cybersecurity and technology specialist backed by a strong background in software engineering, system development, and data management. An alumna of the University of Missouri, St. Louis with a Master’s in Cybersecurity, she also holds a Bachelor’s degree in Computer Science and Engineering.",
+      "Currently leading web initiatives as Webmaster for HINDIUSA Inc. and Website Chair for PyData St. Louis, Sarika specializes in database-driven applications, web platform management, automation, and secure, user-focused design. With proficiency in Python, Linux, AWS, and contemporary security tools, she blends sharp analytical thinking with a passion for lifelong learning to overcome tough technical and business problems."
+    ],
+    "photo": "/assets/images/organizers/sarika.jpeg"
   }
 ]
